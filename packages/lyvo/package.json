@@ -77,7 +77,7 @@
 		"@types/node": "^26.6.6",
 		"astro": "^7.4.11",
 		"oxlint": "^1.93.0",
-		"prettier": "3.10.1",
+		"prettier": "3.10.2",
 		"prettier-plugin-astro": "1.1.2",
 		"prettier-plugin-tailwindcss": "^0.8.1",
 		"typescript": "^6.0.3"
